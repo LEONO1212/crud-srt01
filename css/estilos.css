@@ -1,0 +1,11 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+}
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 4px; }
+input, button { font-size: 16px; padding: 10px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+.error { color: #c00; }
