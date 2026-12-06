@@ -27,7 +27,22 @@
       <h1>Ventas SRT-01</h1>
       <button id="btn-salir">Salir</button>
     </header>
-    <p>Sesión iniciada ✅</p>
+        <input type="search" id="buscador" placeholder="Buscar por nombre o N.º de boleto">
+    <p id="resumen"></p>
+
+    <div class="tabla-scroll">
+      <table>
+        <thead>
+          <tr><th>Fecha</th><th>Nombre</th><th>Boletos</th><th>Monto</th><th>Estado</th></tr>
+        </thead>
+        <tbody id="tabla-ventas"></tbody>
+      </table>
+    </div>
+
+    <dialog id="detalle">
+      <div id="detalle-contenido"></div>
+      <button id="btn-cerrar-detalle">Cerrar</button>
+    </dialog>
   </section>
 
   <script type="module" src="js/app.js"></script>

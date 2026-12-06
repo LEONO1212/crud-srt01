@@ -9,3 +9,10 @@ label { display: grid; gap: 4px; }
 input, button { font-size: 16px; padding: 10px; }
 header { display: flex; justify-content: space-between; align-items: center; }
 .error { color: #c00; }
+#buscador { width: 100%; box-sizing: border-box; }
+.tabla-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; white-space: nowrap; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: #f3f3f3; }
+dialog { width: min(90vw, 480px); }
